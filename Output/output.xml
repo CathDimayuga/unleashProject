@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.14.3 on win32)" generated="2026-02-18T16:09:09.862451" rpa="false" schemaversion="5">
+<suite id="s1" name="Test" source="C:\Users\ForWork\PycharmProjects\UnleashProject\Test">
+<suite id="s1-s1" name="Login" source="C:\Users\ForWork\PycharmProjects\UnleashProject\Test\Login.robot">
+<test id="s1-s1-t1" name="Verify the application launches successfully" line="9">
+<kw name="Open Unleash Application" owner="Keywords">
+<kw name="Open Application" owner="AppiumLibrary">
+<arg>${REMOTE_URL}</arg>
+<arg>appium:platformName=${PLATFORM_NAME}</arg>
+<arg>appium:deviceName=${DEVICE_NAME}</arg>
+<arg>appPackage=${APP_PACKAGE}</arg>
+<arg>appium:automationName=${AUTOMATION_NAME}</arg>
+<arg>appActivity=${APP_ACTIVITY}</arg>
+<arg>appium:noReset=${NO_RESET}</arg>
+<arg>autoGrantPermissions=${AUTO_GRANT}</arg>
+<doc>Opens a new application to the given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.19/guides/caps/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | No     | alias             |</doc>
+<status status="PASS" start="2026-02-18T16:09:10.054934" elapsed="13.560942"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="AppiumLibrary">
+<msg time="2026-02-18T16:09:27.992820" level="INFO">xpath criteria: //android.view.View[@content-desc="For You"]</msg>
+<arg>${PRELOGIN-FOR YOU-TAB}</arg>
+<arg>${TIME_OUT}</arg>
+<doc>Waits until the element specified by the ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2026-02-18T16:09:23.616049" elapsed="4.376845"/>
+</kw>
+<status status="PASS" start="2026-02-18T16:09:10.054002" elapsed="17.938965"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Application launches successfully</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-18T16:09:27.993067" elapsed="0.000246"/>
+</kw>
+<tag>Sanity_Testing</tag>
+<status status="PASS" start="2026-02-18T16:09:10.052946" elapsed="17.940459"/>
+</test>
+<test id="s1-s1-t2" name="Verify that the user is redirected to Login screen" line="13">
+<kw name="Navigate to Login screen" owner="Keywords">
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-02-18T16:09:27.994681" level="INFO">Clicking element '//android.widget.ImageView[@content-desc="Profile"]'.</msg>
+<msg time="2026-02-18T16:09:32.229574" level="INFO">xpath criteria: //android.widget.ImageView[@content-desc="Profile"]</msg>
+<arg>${PRELOGIN-PROFILE-TAB}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-18T16:09:27.993958" elapsed="4.235734"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="AppiumLibrary">
+<arg>Sign in with your email address</arg>
+<arg>${TIME_OUT}</arg>
+<doc>Waits until the ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-02-18T16:09:32.229894" elapsed="2.059261"/>
+</kw>
+<status status="PASS" start="2026-02-18T16:09:27.993783" elapsed="6.295454"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>User is navigated to Login screen</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-18T16:09:34.289377" elapsed="0.000357"/>
+</kw>
+<tag>Sanity_Testing</tag>
+<status status="PASS" start="2026-02-18T16:09:27.993526" elapsed="6.296311"/>
+</test>
+<test id="s1-s1-t3" name="Verify that the user can successfully Login" line="17">
+<kw name="Input User Email Address" owner="Keywords">
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-02-18T16:09:34.291570" level="INFO">Clicking element '//android.widget.EditText[1]'.</msg>
+<msg time="2026-02-18T16:09:39.792675" level="INFO">xpath criteria: //android.widget.EditText[1]</msg>
+<arg>${LOGIN-EMAIL-FIELD}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-18T16:09:34.290650" elapsed="5.502116"/>
+</kw>
+<kw name="Input Text" owner="AppiumLibrary">
+<msg time="2026-02-18T16:09:39.794176" level="INFO">Typing text 'caath0026@gmail.com' into text field '//android.widget.EditText[1]'</msg>
+<msg time="2026-02-18T16:09:43.939753" level="INFO">xpath criteria: //android.widget.EditText[1]</msg>
+<arg>${LOGIN-EMAIL-FIELD}</arg>
+<arg>${USER-CREDS}[userEmail]</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-18T16:09:39.792916" elapsed="4.146940"/>
+</kw>
+<status status="PASS" start="2026-02-18T16:09:34.290395" elapsed="9.649588"/>
+</kw>
+<kw name="Input User Password" owner="Keywords">
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-02-18T16:09:43.942954" level="INFO">Clicking element '//android.widget.EditText[2]'.</msg>
+<msg time="2026-02-18T16:09:48.113237" level="INFO">xpath criteria: //android.widget.EditText[2]</msg>
+<arg>${LOGIN-PASSWORD-FIELD}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-18T16:09:43.940966" elapsed="4.172355"/>
+</kw>
+<kw name="Input Text" owner="AppiumLibrary">
+<msg time="2026-02-18T16:09:48.114654" level="INFO">Typing text 'Unleash@1234' into text field '//android.widget.EditText[2]'</msg>
+<msg time="2026-02-18T16:09:52.266035" level="INFO">xpath criteria: //android.widget.EditText[2]</msg>
+<arg>${LOGIN-PASSWORD-FIELD}</arg>
+<arg>${USER-CREDS}[userPassword]</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-18T16:09:48.113464" elapsed="4.152696"/>
+</kw>
+<status status="PASS" start="2026-02-18T16:09:43.940485" elapsed="8.325878"/>
+</kw>
+<kw name="Tap Log in Button" owner="Keywords">
+<kw name="Expect Element" owner="AppiumLibrary">
+<msg time="2026-02-18T16:09:56.411102" level="INFO">xpath criteria: //android.view.View[@content-desc="Log in"]</msg>
+<arg>${LOGIN-LOGIN-BUTTON}</arg>
+<arg>enabled</arg>
+<doc>Verifies that the element with the given ``locator`` has the desired ``state`` (visible, not visible, enabled, disabled.)</doc>
+<status status="PASS" start="2026-02-18T16:09:52.267251" elapsed="4.143916"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Log in button is enabled</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-18T16:09:56.411292" elapsed="0.000223"/>
+</kw>
+<kw name="Expect Element" owner="AppiumLibrary">
+<msg time="2026-02-18T16:10:01.037566" level="INFO">xpath criteria: //android.view.View[@content-desc="Remember Me"]</msg>
+<arg>${LOGIN-REMEMER ME-TOGGLE}</arg>
+<arg>enabled</arg>
+<doc>Verifies that the element with the given ``locator`` has the desired ``state`` (visible, not visible, enabled, disabled.)</doc>
+<status status="PASS" start="2026-02-18T16:09:56.411590" elapsed="4.626107"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-02-18T16:10:01.038880" level="INFO">Clicking element '//android.view.View[@content-desc="Log in"]'.</msg>
+<msg time="2026-02-18T16:10:05.232878" level="INFO">xpath criteria: //android.view.View[@content-desc="Log in"]</msg>
+<arg>${LOGIN-LOGIN-BUTTON}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-18T16:10:01.037848" elapsed="4.195097"/>
+</kw>
+<status status="PASS" start="2026-02-18T16:09:52.266769" elapsed="12.966243"/>
+</kw>
+<kw name="Navigate to Profile screen" owner="Keywords">
+<kw name="Wait Until Page Contains Element" owner="AppiumLibrary">
+<msg time="2026-02-18T16:10:10.151916" level="INFO">xpath criteria: //android.widget.ImageView[@content-desc="Profile"]</msg>
+<arg>${NAVBAR-PROFILE-TAB}</arg>
+<arg>${TIME_OUT}</arg>
+<doc>Waits until the element specified by the ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2026-02-18T16:10:05.233356" elapsed="4.918636"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-02-18T16:10:10.153625" level="INFO">Clicking element '//android.widget.ImageView[@content-desc="Profile"]'.</msg>
+<msg time="2026-02-18T16:10:14.415397" level="INFO">xpath criteria: //android.widget.ImageView[@content-desc="Profile"]</msg>
+<arg>${NAVBAR-PROFILE-TAB}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-18T16:10:10.152168" elapsed="4.263313"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="AppiumLibrary">
+<msg time="2026-02-18T16:10:16.594004" level="INFO">xpath criteria: //android.widget.ImageView[@content-desc="Passport"]</msg>
+<arg>${PROFILE-PASSPORT-BUTTON}</arg>
+<arg>${TIME_OUT}</arg>
+<doc>Waits until the element specified by the ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2026-02-18T16:10:14.415599" elapsed="2.178469"/>
+</kw>
+<status status="PASS" start="2026-02-18T16:10:05.233156" elapsed="11.360969"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>User successfully Logged in</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-18T16:10:16.594215" elapsed="0.000228"/>
+</kw>
+<kw name="Terminate App" owner="Keywords" type="TEARDOWN">
+<kw name="Terminate Application" owner="AppiumLibrary">
+<arg>${APP_PACKAGE}</arg>
+<doc>Terminates the given app on the device.</doc>
+<status status="PASS" start="2026-02-18T16:10:16.594765" elapsed="2.814702"/>
+</kw>
+<status status="PASS" start="2026-02-18T16:10:16.594613" elapsed="2.814947"/>
+</kw>
+<tag>Sanity_Testing</tag>
+<status status="PASS" start="2026-02-18T16:09:34.289969" elapsed="45.119625"/>
+</test>
+<doc>Validating Login functions</doc>
+<status status="PASS" start="2026-02-18T16:09:09.887159" elapsed="69.522934"/>
+</suite>
+<status status="PASS" start="2026-02-18T16:09:09.863721" elapsed="69.546912"/>
+</suite>
+<statistics>
+<total>
+<stat pass="3" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="3" fail="0" skip="0">Sanity_Testing</stat>
+</tag>
+<suite>
+<stat name="Test" id="s1" pass="3" fail="0" skip="0">Test</stat>
+<stat name="Login" id="s1-s1" pass="3" fail="0" skip="0">Test.Login</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
