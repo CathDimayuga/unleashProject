@@ -33,7 +33,7 @@ Verify that the user can successfully Login using valid email and password
     Input User Password
     Tap Log in Button
     Navigate to Profile screen
-    Log To Console        User successfully Logged in
+    Log To Console        User successfully Logged in using valid credentials
 
 
 
