@@ -1,10 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.4.1 (Python 3.14.3 on win32)" generated="2026-02-18T16:09:09.862451" rpa="false" schemaversion="5">
-<suite id="s1" name="Test" source="C:\Users\ForWork\PycharmProjects\UnleashProject\Test">
-<suite id="s1-s1" name="Login" source="C:\Users\ForWork\PycharmProjects\UnleashProject\Test\Login.robot">
-<test id="s1-s1-t1" name="Verify the application launches successfully" line="9">
+<robot generator="Robot 7.4.1 (Python 3.14.3 on win32)" generated="2026-03-16T19:27:55.353235" rpa="false" schemaversion="5">
+<suite id="s1" name="Login" source="C:\Users\ForWork\PycharmProjects\UnleashProject\Test\Login.robot">
+<test id="s1-t1" name="Verify the application launches successfully" line="9">
 <kw name="Open Unleash Application" owner="Keywords">
+<msg time="2026-03-16T19:27:55.499244" level="TRACE">Arguments: [  ]</msg>
 <kw name="Open Application" owner="AppiumLibrary">
+<msg time="2026-03-16T19:27:55.499771" level="TRACE">Arguments: [ 'http://localhost:4723' | appium:platformName='Android' | appium:deviceName='emulator-5554' | appPackage='com.hs.unleash' | appium:automationName='UiAutomator2' | appActivity='com.hs.unleash.MainActivity' | appium:noReset='false' | autoGrantPermissions='true' ]</msg>
+<msg time="2026-03-16T19:27:55.500320" level="DEBUG">POST http://localhost:4723/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'appium:platformName': 'Android', 'appium:deviceName': 'emulator-5554', 'appium:appPackage': 'com.hs.unleash', 'appium:automationName': 'UiAutomator2', 'appium:appActivity': 'com.hs.unleash.MainActivity', 'appium:noReset': 'false', 'appium:autoGrantPermissions': 'true'}}}</msg>
+<msg time="2026-03-16T19:27:55.500643" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:28:04.758624" level="DEBUG">http://localhost:4723 "POST /session HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:28:04.758912" level="DEBUG">Remote response: status=200 | data={"value":{"capabilities":{"platformName":"Android","deviceName":"emulator-5554","appPackage":"com.hs.unleash","automationName":"UiAutomator2","appActivity":"com.hs.unleash.MainActivity","noReset":false,"autoGrantPermissions":true,"platform":"LINUX","webStorageEnabled":false,"takesScreenshot":true,"javascriptEnabled":true,"databaseEnabled":false,"networkConnectionEnabled":true,"locationContextEnabled":false,"warnings":{},"desired":{"platformName":"Android","deviceName":"emulator-5554","appPackage":"com.hs.unleash","automationName":"UiAutomator2","appActivity":"com.hs.unleash.MainActivity","noReset":false,"autoGrantPermissions":true},"deviceUDID":"emulator-5554","pixelRatio":"2.625","statBarHeight":63,"viewportRect":{"left":0,"top":63,"width":1080,"height":2337},"deviceApiLevel":36,"platformVersion":"16","deviceManufacturer":"Google","deviceModel":"sdk_gphone64_x86_64","deviceScreenSize":"1080x2400","deviceScreenDensity":420},"sessionId":"8725563d-0f41-4b4a-b9e8-0a16c1246ab6"}} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '990', 'ETag': 'W/"3de-zvvWjm2W+4qd+dd51ZJn6jeumXI"', 'Date': 'Mon, 16 Mar 2026 11:28:04 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:28:04.759108" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:28:04.761149" level="DEBUG">Opened application with session id 8725563d-0f41-4b4a-b9e8-0a16c1246ab6</msg>
+<msg time="2026-03-16T19:28:04.761432" level="TRACE">Return: 1</msg>
 <arg>${REMOTE_URL}</arg>
 <arg>appium:platformName=${PLATFORM_NAME}</arg>
 <arg>appium:deviceName=${DEVICE_NAME}</arg>
@@ -19,171 +27,580 @@ Please check https://appium.io/docs/en/2.19/guides/caps/
 | *Option*            | *Man.* | *Description*     |
 | remote_url          | Yes    | Appium server url |
 | alias               | No     | alias             |</doc>
-<status status="PASS" start="2026-02-18T16:09:10.054934" elapsed="13.560942"/>
+<status status="PASS" start="2026-03-16T19:27:55.499544" elapsed="9.262045"/>
 </kw>
 <kw name="Wait Until Page Contains Element" owner="AppiumLibrary">
-<msg time="2026-02-18T16:09:27.992820" level="INFO">xpath criteria: //android.view.View[@content-desc="For You"]</msg>
+<msg time="2026-03-16T19:28:04.761995" level="TRACE">Arguments: [ '//android.view.View[@content-desc="For You"]' | '10s' ]</msg>
+<msg time="2026-03-16T19:28:04.762645" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements {'using': 'xpath', 'value': '//android.view.View[@content-desc="For You"]'}</msg>
+<msg time="2026-03-16T19:28:04.763624" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:28:08.390500" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:28:08.390827" level="DEBUG">Remote response: status=200 | data={"value":[{"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-002b-0000-001300000003","ELEMENT":"00000000-0000-002b-0000-001300000003"}]} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '139', 'ETag': 'W/"8b-OzqzZfgMy3PjjXcuQlLcqGuyyak"', 'Date': 'Mon, 16 Mar 2026 11:28:08 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:28:08.390983" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:28:08.391383" level="INFO">xpath criteria: //android.view.View[@content-desc="For You"]</msg>
+<msg time="2026-03-16T19:28:08.391471" level="TRACE">Return: None</msg>
 <arg>${PRELOGIN-FOR YOU-TAB}</arg>
 <arg>${TIME_OUT}</arg>
 <doc>Waits until the element specified by the ``locator`` appears on the current page.</doc>
-<status status="PASS" start="2026-02-18T16:09:23.616049" elapsed="4.376845"/>
+<status status="PASS" start="2026-03-16T19:28:04.761759" elapsed="3.629799"/>
 </kw>
-<status status="PASS" start="2026-02-18T16:09:10.054002" elapsed="17.938965"/>
+<msg time="2026-03-16T19:28:08.391642" level="TRACE">Return: None</msg>
+<status status="PASS" start="2026-03-16T19:27:55.499128" elapsed="12.892589"/>
 </kw>
 <kw name="Log To Console" owner="BuiltIn">
+<msg time="2026-03-16T19:28:08.392913" level="TRACE">Arguments: [ 'Application launches successfully' ]</msg>
+<msg time="2026-03-16T19:28:08.393164" level="TRACE">Return: None</msg>
 <arg>Application launches successfully</arg>
 <doc>Logs the given message to the console.</doc>
-<status status="PASS" start="2026-02-18T16:09:27.993067" elapsed="0.000246"/>
+<status status="PASS" start="2026-03-16T19:28:08.392547" elapsed="0.000662"/>
 </kw>
 <tag>Sanity_Testing</tag>
-<status status="PASS" start="2026-02-18T16:09:10.052946" elapsed="17.940459"/>
+<status status="PASS" start="2026-03-16T19:27:55.498571" elapsed="12.895190"/>
 </test>
-<test id="s1-s1-t2" name="Verify that the user is redirected to Login screen" line="13">
+<test id="s1-t2" name="Verify that the user is redirected to Login screen" line="13">
 <kw name="Navigate to Login screen" owner="Keywords">
+<msg time="2026-03-16T19:28:08.395450" level="TRACE">Arguments: [  ]</msg>
 <kw name="Click Element" owner="AppiumLibrary">
-<msg time="2026-02-18T16:09:27.994681" level="INFO">Clicking element '//android.widget.ImageView[@content-desc="Profile"]'.</msg>
-<msg time="2026-02-18T16:09:32.229574" level="INFO">xpath criteria: //android.widget.ImageView[@content-desc="Profile"]</msg>
+<msg time="2026-03-16T19:28:08.395907" level="TRACE">Arguments: [ '//android.widget.ImageView[@content-desc="Profile"]' ]</msg>
+<msg time="2026-03-16T19:28:08.397922" level="INFO">Clicking element '//android.widget.ImageView[@content-desc="Profile"]'.</msg>
+<msg time="2026-03-16T19:28:08.398252" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements {'using': 'xpath', 'value': '//android.widget.ImageView[@content-desc="Profile"]'}</msg>
+<msg time="2026-03-16T19:28:08.398784" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:28:10.517304" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:28:10.517573" level="DEBUG">Remote response: status=200 | data={"value":[{"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-002b-0000-001d00000003","ELEMENT":"00000000-0000-002b-0000-001d00000003"}]} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '139', 'ETag': 'W/"8b-Z6g0sqHuTQfwaY/+XXq1sI2j/vY"', 'Date': 'Mon, 16 Mar 2026 11:28:10 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:28:10.517722" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:28:10.518258" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-001d00000003/click {}</msg>
+<msg time="2026-03-16T19:28:10.518539" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:28:12.684679" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-001d00000003/click HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:28:12.685184" level="DEBUG">Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '14', 'ETag': 'W/"e-9/1BuKMgFObM1mWJm+YjxtXJnUM"', 'Date': 'Mon, 16 Mar 2026 11:28:12 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:28:12.685513" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:28:12.685896" level="INFO">xpath criteria: //android.widget.ImageView[@content-desc="Profile"]</msg>
+<msg time="2026-03-16T19:28:12.686049" level="TRACE">Return: None</msg>
 <arg>${PRELOGIN-PROFILE-TAB}</arg>
 <doc>Clicks the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-02-18T16:09:27.993958" elapsed="4.235734"/>
+<status status="PASS" start="2026-03-16T19:28:08.395726" elapsed="4.290602"/>
 </kw>
 <kw name="Wait Until Page Contains" owner="AppiumLibrary">
+<msg time="2026-03-16T19:28:12.687343" level="TRACE">Arguments: [ 'Sign in with your email address' | '10s' ]</msg>
+<msg time="2026-03-16T19:28:12.688091" level="DEBUG">GET http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/source {}</msg>
+<msg time="2026-03-16T19:28:12.688801" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:28:14.756237" level="DEBUG">http://localhost:4723 "GET /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/source HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:28:14.756445" level="DEBUG">Remote response: status=200 | data={"value":"&lt;?xml version='1.0' encoding='UTF-8' standalone='yes' ?&gt;\r\n&lt;hierarchy index=\"0\" class=\"hierarchy\" rotation=\"0\" width=\"1080\" height=\"2400\"&gt;\r\n  &lt;android.widget.FrameLayout index=\"0\" package=\"com.hs.unleash\" class=\"android.widget.FrameLayout\" text=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"false\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[0,0][1080,2400]\" displayed=\"true\" a11y-important=\"true\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\"&gt;\r\n    &lt;android.widget.LinearLayout index=\"0\" package=\"com.hs.unleash\" class=\"android.widget.LinearLayout\" text=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"false\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[0,0][1080,2400]\" displayed=\"true\" a11y-important=\"false\" screen-reader-focusable=\"false\" drawing-order=\"1\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\"&gt;\r\n      &lt;android.widget.FrameLayout index=\"0\" package=\"com.hs.unleash\" class=\"android.widget.FrameLayout\" text=\"\" resource-id=\"android:id/content\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"false\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[0,0][1080,2400]\" displayed=\"true\" a11y-important=\"false\" screen-reader-focusable=\"false\" drawing-order=\"2\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\"&gt;\r\n        &lt;android.widget.FrameLayout index=\"0\" package=\"com.hs.unleash\" class=\"android.widget.FrameLayout\" text=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"true\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[0,0][1080,2400]\" displayed=\"true\" a11y-important=\"false\" screen-reader-focusable=\"false\" drawing-order=\"1\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" pane-title=\" \" window-id=\"43\"&gt;\r\n          &lt;android.view.View index=\"0\" package=\"com.hs.unleash\" class=\"android.view.View\" text=\"\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"false\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[0,0][1080,2400]\" displayed=\"true\" a11y-important=\"false\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\"&gt;\r\n            &lt;android.view.View index=\"0\" package=\"com.hs.unleash\" class=\"android.view.View\" text=\"\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"false\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[0,0][1080,2400]\" displayed=\"true\" a11y-important=\"false\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\"&gt;\r\n              &lt;android.view.View index=\"0\" package=\"com.hs.unleash\" class=\"android.view.View\" text=\"\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"false\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[0,0][1080,2337]\" displayed=\"true\" a11y-important=\"false\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\"&gt;\r\n                &lt;android.view.View index=\"0\" package=\"com.hs.unleash\" class=\"android.view.View\" text=\"\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"false\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[0,0][1080,2337]\" displayed=\"true\" a11y-important=\"false\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\"&gt;\r\n                  &lt;android.view.View index=\"0\" package=\"com.hs.unleash\" class=\"android.view.View\" text=\"\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"false\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[0,63][1080,2121]\" displayed=\"true\" a11y-important=\"false\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\"&gt;\r\n                    &lt;android.view.View index=\"0\" package=\"com.hs.unleash\" class=\"android.view.View\" text=\"\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"true\" enabled=\"true\" focusable=\"true\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[26,136][152,262]\" displayed=\"true\" a11y-important=\"true\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n                    &lt;android.widget.ImageView index=\"1\" package=\"com.hs.unleash\" class=\"android.widget.ImageView\" text=\"\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"false\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[40,136][1040,585]\" displayed=\"true\" a11y-important=\"false\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n                    &lt;android.view.View index=\"2\" package=\"com.hs.unleash\" class=\"android.view.View\" text=\"\" content-desc=\"Sign in\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"true\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[436,585][644,664]\" displayed=\"true\" a11y-important=\"true\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n                    &lt;android.view.View index=\"3\" package=\"com.hs.unleash\" class=\"android.view.View\" text=\"\" content-desc=\"Sign in with your email address\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"true\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[261,713][819,760]\" displayed=\"true\" a11y-important=\"true\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n                    &lt;android.widget.ImageView index=\"4\" package=\"com.hs.unleash\" class=\"android.widget.ImageView\" text=\"\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"false\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[82,858][148,923]\" displayed=\"true\" a11y-important=\"false\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n                    &lt;android.widget.EditText index=\"5\" package=\"com.hs.unleash\" class=\"android.widget.EditText\" text=\"\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"true\" enabled=\"true\" focusable=\"true\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[195,812][1037,969]\" displayed=\"true\" hint=\"Email\" a11y-important=\"true\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n                    &lt;android.widget.ImageView index=\"6\" package=\"com.hs.unleash\" class=\"android.widget.ImageView\" text=\"\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"false\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[82,1096][148,1161]\" displayed=\"true\" a11y-important=\"false\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n                    &lt;android.widget.EditText index=\"7\" package=\"com.hs.unleash\" class=\"android.widget.EditText\" text=\"\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"true\" enabled=\"true\" focusable=\"true\" focused=\"false\" long-clickable=\"false\" password=\"true\" scrollable=\"false\" selected=\"false\" bounds=\"[195,1050][1037,1207]\" displayed=\"true\" hint=\"Password\" a11y-important=\"true\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\"&gt;\r\n                      &lt;android.widget.ImageView index=\"0\" package=\"com.hs.unleash\" class=\"android.widget.ImageView\" text=\"\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"true\" enabled=\"true\" focusable=\"true\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[911,1065][1037,1191]\" displayed=\"true\" a11y-important=\"true\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n                    &lt;/android.widget.EditText&gt;\r\n                    &lt;android.view.View index=\"8\" package=\"com.hs.unleash\" class=\"android.view.View\" text=\"\" content-desc=\"Remember Me\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"true\" enabled=\"true\" focusable=\"true\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[40,1285][438,1358]\" displayed=\"true\" a11y-important=\"true\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n                    &lt;android.view.View index=\"9\" package=\"com.hs.unleash\" class=\"android.view.View\" text=\"\" content-desc=\"Forgot Password?\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"true\" enabled=\"true\" focusable=\"true\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[779,1303][1040,1340]\" displayed=\"true\" a11y-important=\"true\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n                    &lt;android.view.View index=\"10\" package=\"com.hs.unleash\" class=\"android.view.View\" text=\"\" content-desc=\"Log in\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"true\" enabled=\"true\" focusable=\"true\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[40,1481][1040,1647]\" displayed=\"true\" a11y-important=\"true\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n                    &lt;android.view.View index=\"11\" package=\"com.hs.unleash\" class=\"android.view.View\" text=\"\" content-desc=\"Don't have an account?&amp;#10;Sign up\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"true\" enabled=\"true\" focusable=\"true\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[40,1671][1040,1713]\" displayed=\"true\" a11y-important=\"true\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n                    &lt;android.view.View index=\"12\" package=\"com.hs.unleash\" class=\"android.view.View\" text=\"\" content-desc=\"Or Sign in using\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"true\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[444,1762][636,1794]\" displayed=\"true\" a11y-important=\"true\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n                    &lt;android.widget.ImageView index=\"13\" package=\"com.hs.unleash\" class=\"android.widget.ImageView\" text=\"\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"true\" enabled=\"true\" focusable=\"true\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[353,1843][521,2011]\" displayed=\"true\" a11y-important=\"true\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n                    &lt;android.widget.ImageView index=\"14\" package=\"com.hs.unleash\" class=\"android.widget.ImageView\" text=\"\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"true\" enabled=\"true\" focusable=\"true\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[559,1843][727,2011]\" displayed=\"true\" a11y-important=\"true\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n                  &lt;/android.view.View&gt;\r\n                &lt;/android.view.View&gt;\r\n              &lt;/android.view.View&gt;\r\n            &lt;/android.view.View&gt;\r\n          &lt;/android.view.View&gt;\r\n        &lt;/android.widget.FrameLayout&gt;\r\n      &lt;/android.widget.FrameLayout&gt;\r\n    &lt;/android.widget.LinearLayout&gt;\r\n  &lt;/android.widget.FrameLayout&gt;\r\n&lt;/hierarchy&gt;"} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '17477', 'ETag': 'W/"4445-wAQq70AbkK3Mda4hzTkV9Dw3Smc"', 'Date': 'Mon, 16 Mar 2026 11:28:14 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:28:14.756792" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:28:14.757006" level="TRACE">Return: None</msg>
 <arg>Sign in with your email address</arg>
 <arg>${TIME_OUT}</arg>
 <doc>Waits until the ``text`` appears on the current page.</doc>
-<status status="PASS" start="2026-02-18T16:09:32.229894" elapsed="2.059261"/>
+<status status="PASS" start="2026-03-16T19:28:12.686907" elapsed="2.070160"/>
 </kw>
-<status status="PASS" start="2026-02-18T16:09:27.993783" elapsed="6.295454"/>
+<msg time="2026-03-16T19:28:14.757159" level="TRACE">Return: None</msg>
+<status status="PASS" start="2026-03-16T19:28:08.395167" elapsed="6.362070"/>
 </kw>
 <kw name="Log To Console" owner="BuiltIn">
+<msg time="2026-03-16T19:28:14.757948" level="TRACE">Arguments: [ 'User is navigated to Login screen' ]</msg>
+<msg time="2026-03-16T19:28:14.758162" level="TRACE">Return: None</msg>
 <arg>User is navigated to Login screen</arg>
 <doc>Logs the given message to the console.</doc>
-<status status="PASS" start="2026-02-18T16:09:34.289377" elapsed="0.000357"/>
+<status status="PASS" start="2026-03-16T19:28:14.757765" elapsed="0.000442"/>
 </kw>
 <tag>Sanity_Testing</tag>
-<status status="PASS" start="2026-02-18T16:09:27.993526" elapsed="6.296311"/>
+<status status="PASS" start="2026-03-16T19:28:08.394562" elapsed="6.363969"/>
 </test>
-<test id="s1-s1-t3" name="Verify that the user can successfully Login" line="17">
-<kw name="Input User Email Address" owner="Keywords">
+<test id="s1-t3" name="Verify that the user cannot login with invalid email and password" line="17">
 <kw name="Click Element" owner="AppiumLibrary">
-<msg time="2026-02-18T16:09:34.291570" level="INFO">Clicking element '//android.widget.EditText[1]'.</msg>
-<msg time="2026-02-18T16:09:39.792675" level="INFO">xpath criteria: //android.widget.EditText[1]</msg>
+<msg time="2026-03-16T19:28:14.759637" level="TRACE">Arguments: [ '//android.widget.EditText[1]' ]</msg>
+<msg time="2026-03-16T19:28:14.760688" level="INFO">Clicking element '//android.widget.EditText[1]'.</msg>
+<msg time="2026-03-16T19:28:14.760826" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements {'using': 'xpath', 'value': '//android.widget.EditText[1]'}</msg>
+<msg time="2026-03-16T19:28:14.761072" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:28:16.845465" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:28:16.845567" level="DEBUG">Remote response: status=200 | data={"value":[{"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-002b-0000-003e00000003","ELEMENT":"00000000-0000-002b-0000-003e00000003"}]} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '139', 'ETag': 'W/"8b-RPnmvq5TJfNWuino/JJw1taQX2Q"', 'Date': 'Mon, 16 Mar 2026 11:28:16 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:28:16.845611" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:28:16.845806" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-003e00000003/click {}</msg>
+<msg time="2026-03-16T19:28:16.846200" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:28:20.307130" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-003e00000003/click HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:28:20.307347" level="DEBUG">Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '14', 'ETag': 'W/"e-9/1BuKMgFObM1mWJm+YjxtXJnUM"', 'Date': 'Mon, 16 Mar 2026 11:28:20 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:28:20.307510" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:28:20.307789" level="INFO">xpath criteria: //android.widget.EditText[1]</msg>
+<msg time="2026-03-16T19:28:20.307854" level="TRACE">Return: None</msg>
 <arg>${LOGIN-EMAIL-FIELD}</arg>
 <doc>Clicks the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-02-18T16:09:34.290650" elapsed="5.502116"/>
+<status status="PASS" start="2026-03-16T19:28:14.759533" elapsed="5.548386"/>
 </kw>
 <kw name="Input Text" owner="AppiumLibrary">
-<msg time="2026-02-18T16:09:39.794176" level="INFO">Typing text 'caath0026@gmail.com' into text field '//android.widget.EditText[1]'</msg>
-<msg time="2026-02-18T16:09:43.939753" level="INFO">xpath criteria: //android.widget.EditText[1]</msg>
+<msg time="2026-03-16T19:28:20.309017" level="TRACE">Arguments: [ '//android.widget.EditText[1]' | 'invalid@email.com' ]</msg>
+<msg time="2026-03-16T19:28:20.310818" level="INFO">Typing text 'invalid@email.com' into text field '//android.widget.EditText[1]'</msg>
+<msg time="2026-03-16T19:28:20.311042" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements {'using': 'xpath', 'value': '//android.widget.EditText[1]'}</msg>
+<msg time="2026-03-16T19:28:20.311681" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:28:22.400025" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:28:22.400165" level="DEBUG">Remote response: status=200 | data={"value":[{"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-002b-0000-003e00000003","ELEMENT":"00000000-0000-002b-0000-003e00000003"}]} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '139', 'ETag': 'W/"8b-RPnmvq5TJfNWuino/JJw1taQX2Q"', 'Date': 'Mon, 16 Mar 2026 11:28:22 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:28:22.400215" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:28:22.400404" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-003e00000003/value {'text': 'invalid@email.com', 'value': ['i', 'n', 'v', 'a', 'l', 'i', 'd', '@', 'e', 'm', 'a', 'i', 'l', '.', 'c', 'o', 'm']}</msg>
+<msg time="2026-03-16T19:28:22.400643" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:28:24.488358" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-003e00000003/value HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:28:24.488524" level="DEBUG">Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '14', 'ETag': 'W/"e-9/1BuKMgFObM1mWJm+YjxtXJnUM"', 'Date': 'Mon, 16 Mar 2026 11:28:24 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:28:24.488602" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:28:24.488732" level="INFO">xpath criteria: //android.widget.EditText[1]</msg>
+<msg time="2026-03-16T19:28:24.488756" level="TRACE">Return: None</msg>
 <arg>${LOGIN-EMAIL-FIELD}</arg>
-<arg>${USER-CREDS}[userEmail]</arg>
+<arg>invalid@email.com</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-02-18T16:09:39.792916" elapsed="4.146940"/>
+<status status="PASS" start="2026-03-16T19:28:20.308796" elapsed="4.179988"/>
 </kw>
-<status status="PASS" start="2026-02-18T16:09:34.290395" elapsed="9.649588"/>
-</kw>
-<kw name="Input User Password" owner="Keywords">
 <kw name="Click Element" owner="AppiumLibrary">
-<msg time="2026-02-18T16:09:43.942954" level="INFO">Clicking element '//android.widget.EditText[2]'.</msg>
-<msg time="2026-02-18T16:09:48.113237" level="INFO">xpath criteria: //android.widget.EditText[2]</msg>
+<msg time="2026-03-16T19:28:24.489163" level="TRACE">Arguments: [ '//android.widget.EditText[2]' ]</msg>
+<msg time="2026-03-16T19:28:24.489921" level="INFO">Clicking element '//android.widget.EditText[2]'.</msg>
+<msg time="2026-03-16T19:28:24.490020" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements {'using': 'xpath', 'value': '//android.widget.EditText[2]'}</msg>
+<msg time="2026-03-16T19:28:24.490251" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:28:26.558333" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:28:26.558442" level="DEBUG">Remote response: status=200 | data={"value":[{"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-002b-0000-004000000003","ELEMENT":"00000000-0000-002b-0000-004000000003"}]} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '139', 'ETag': 'W/"8b-hHbHG5gM68do7fnZoeQKDmRRAEc"', 'Date': 'Mon, 16 Mar 2026 11:28:26 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:28:26.558490" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:28:26.558660" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-004000000003/click {}</msg>
+<msg time="2026-03-16T19:28:26.558973" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:28:29.303333" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-004000000003/click HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:28:29.303550" level="DEBUG">Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '14', 'ETag': 'W/"e-9/1BuKMgFObM1mWJm+YjxtXJnUM"', 'Date': 'Mon, 16 Mar 2026 11:28:29 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:28:29.303709" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:28:29.303986" level="INFO">xpath criteria: //android.widget.EditText[2]</msg>
+<msg time="2026-03-16T19:28:29.304044" level="TRACE">Return: None</msg>
 <arg>${LOGIN-PASSWORD-FIELD}</arg>
 <doc>Clicks the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-02-18T16:09:43.940966" elapsed="4.172355"/>
+<status status="PASS" start="2026-03-16T19:28:24.489067" elapsed="4.815129"/>
 </kw>
 <kw name="Input Text" owner="AppiumLibrary">
-<msg time="2026-02-18T16:09:48.114654" level="INFO">Typing text 'Unleash@1234' into text field '//android.widget.EditText[2]'</msg>
-<msg time="2026-02-18T16:09:52.266035" level="INFO">xpath criteria: //android.widget.EditText[2]</msg>
+<msg time="2026-03-16T19:28:29.305024" level="TRACE">Arguments: [ '//android.widget.EditText[2]' | 'wrongpassword' ]</msg>
+<msg time="2026-03-16T19:28:29.306842" level="INFO">Typing text 'wrongpassword' into text field '//android.widget.EditText[2]'</msg>
+<msg time="2026-03-16T19:28:29.307027" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements {'using': 'xpath', 'value': '//android.widget.EditText[2]'}</msg>
+<msg time="2026-03-16T19:28:29.307450" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:28:31.397305" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:28:31.397412" level="DEBUG">Remote response: status=200 | data={"value":[{"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-002b-0000-004000000003","ELEMENT":"00000000-0000-002b-0000-004000000003"}]} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '139', 'ETag': 'W/"8b-hHbHG5gM68do7fnZoeQKDmRRAEc"', 'Date': 'Mon, 16 Mar 2026 11:28:31 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:28:31.397456" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:28:31.397706" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-004000000003/value {'text': 'wrongpassword', 'value': ['w', 'r', 'o', 'n', 'g', 'p', 'a', 's', 's', 'w', 'o', 'r', 'd']}</msg>
+<msg time="2026-03-16T19:28:31.397979" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:28:33.485239" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-004000000003/value HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:28:33.485353" level="DEBUG">Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '14', 'ETag': 'W/"e-9/1BuKMgFObM1mWJm+YjxtXJnUM"', 'Date': 'Mon, 16 Mar 2026 11:28:33 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:28:33.485402" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:28:33.485540" level="INFO">xpath criteria: //android.widget.EditText[2]</msg>
+<msg time="2026-03-16T19:28:33.485571" level="TRACE">Return: None</msg>
 <arg>${LOGIN-PASSWORD-FIELD}</arg>
-<arg>${USER-CREDS}[userPassword]</arg>
+<arg>wrongpassword</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-02-18T16:09:48.113464" elapsed="4.152696"/>
-</kw>
-<status status="PASS" start="2026-02-18T16:09:43.940485" elapsed="8.325878"/>
+<status status="PASS" start="2026-03-16T19:28:29.304694" elapsed="4.180989"/>
 </kw>
 <kw name="Tap Log in Button" owner="Keywords">
+<msg time="2026-03-16T19:28:33.486216" level="TRACE">Arguments: [  ]</msg>
 <kw name="Expect Element" owner="AppiumLibrary">
-<msg time="2026-02-18T16:09:56.411102" level="INFO">xpath criteria: //android.view.View[@content-desc="Log in"]</msg>
+<msg time="2026-03-16T19:28:33.486434" level="TRACE">Arguments: [ '//android.view.View[@content-desc="Log in"]' | 'enabled' ]</msg>
+<msg time="2026-03-16T19:28:33.486647" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements {'using': 'xpath', 'value': '//android.view.View[@content-desc="Log in"]'}</msg>
+<msg time="2026-03-16T19:28:33.487016" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:28:35.604834" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:28:35.605056" level="DEBUG">Remote response: status=200 | data={"value":[{"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-002b-0000-004400000003","ELEMENT":"00000000-0000-002b-0000-004400000003"}]} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '139', 'ETag': 'W/"8b-bKcvaLlqLDWjszytfZ6nAd3fpuc"', 'Date': 'Mon, 16 Mar 2026 11:28:35 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:28:35.605256" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:28:35.605909" level="DEBUG">GET http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-004400000003/enabled {}</msg>
+<msg time="2026-03-16T19:28:35.606726" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:28:37.674053" level="DEBUG">http://localhost:4723 "GET /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-004400000003/enabled HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:28:37.674172" level="DEBUG">Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '14', 'ETag': 'W/"e-2ZHvAWebNQpyjGZTg6uyV8/spTo"', 'Date': 'Mon, 16 Mar 2026 11:28:37 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:28:37.674225" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:28:37.674373" level="INFO">xpath criteria: //android.view.View[@content-desc="Log in"]</msg>
+<msg time="2026-03-16T19:28:37.674402" level="TRACE">Return: None</msg>
 <arg>${LOGIN-LOGIN-BUTTON}</arg>
 <arg>enabled</arg>
 <doc>Verifies that the element with the given ``locator`` has the desired ``state`` (visible, not visible, enabled, disabled.)</doc>
-<status status="PASS" start="2026-02-18T16:09:52.267251" elapsed="4.143916"/>
+<status status="PASS" start="2026-03-16T19:28:33.486314" elapsed="4.188123"/>
 </kw>
 <kw name="Log To Console" owner="BuiltIn">
+<msg time="2026-03-16T19:28:37.674805" level="TRACE">Arguments: [ 'Log in button is enabled' ]</msg>
+<msg time="2026-03-16T19:28:37.674937" level="TRACE">Return: None</msg>
 <arg>Log in button is enabled</arg>
 <doc>Logs the given message to the console.</doc>
-<status status="PASS" start="2026-02-18T16:09:56.411292" elapsed="0.000223"/>
+<status status="PASS" start="2026-03-16T19:28:37.674602" elapsed="0.000364"/>
 </kw>
 <kw name="Expect Element" owner="AppiumLibrary">
-<msg time="2026-02-18T16:10:01.037566" level="INFO">xpath criteria: //android.view.View[@content-desc="Remember Me"]</msg>
+<msg time="2026-03-16T19:28:37.675275" level="TRACE">Arguments: [ '//android.view.View[@content-desc="Remember Me"]' | 'enabled' ]</msg>
+<msg time="2026-03-16T19:28:37.675466" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements {'using': 'xpath', 'value': '//android.view.View[@content-desc="Remember Me"]'}</msg>
+<msg time="2026-03-16T19:28:37.676098" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:28:39.730176" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:28:39.730275" level="DEBUG">Remote response: status=200 | data={"value":[{"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-002b-0000-004200000003","ELEMENT":"00000000-0000-002b-0000-004200000003"}]} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '139', 'ETag': 'W/"8b-l913kFuoLHXc3cskOZx2qTXiTWI"', 'Date': 'Mon, 16 Mar 2026 11:28:39 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:28:39.730335" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:28:39.730500" level="DEBUG">GET http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-004200000003/enabled {}</msg>
+<msg time="2026-03-16T19:28:39.730792" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:28:41.793853" level="DEBUG">http://localhost:4723 "GET /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-004200000003/enabled HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:28:41.794011" level="DEBUG">Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '14', 'ETag': 'W/"e-2ZHvAWebNQpyjGZTg6uyV8/spTo"', 'Date': 'Mon, 16 Mar 2026 11:28:41 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:28:41.794122" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:28:41.794323" level="INFO">xpath criteria: //android.view.View[@content-desc="Remember Me"]</msg>
+<msg time="2026-03-16T19:28:41.794367" level="TRACE">Return: None</msg>
 <arg>${LOGIN-REMEMER ME-TOGGLE}</arg>
 <arg>enabled</arg>
 <doc>Verifies that the element with the given ``locator`` has the desired ``state`` (visible, not visible, enabled, disabled.)</doc>
-<status status="PASS" start="2026-02-18T16:09:56.411590" elapsed="4.626107"/>
+<status status="PASS" start="2026-03-16T19:28:37.675131" elapsed="4.119282"/>
 </kw>
 <kw name="Click Element" owner="AppiumLibrary">
-<msg time="2026-02-18T16:10:01.038880" level="INFO">Clicking element '//android.view.View[@content-desc="Log in"]'.</msg>
-<msg time="2026-02-18T16:10:05.232878" level="INFO">xpath criteria: //android.view.View[@content-desc="Log in"]</msg>
+<msg time="2026-03-16T19:28:41.794830" level="TRACE">Arguments: [ '//android.view.View[@content-desc="Log in"]' ]</msg>
+<msg time="2026-03-16T19:28:41.796457" level="INFO">Clicking element '//android.view.View[@content-desc="Log in"]'.</msg>
+<msg time="2026-03-16T19:28:41.796701" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements {'using': 'xpath', 'value': '//android.view.View[@content-desc="Log in"]'}</msg>
+<msg time="2026-03-16T19:28:41.797089" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:28:43.866684" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:28:43.866797" level="DEBUG">Remote response: status=200 | data={"value":[{"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-002b-0000-004400000003","ELEMENT":"00000000-0000-002b-0000-004400000003"}]} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '139', 'ETag': 'W/"8b-bKcvaLlqLDWjszytfZ6nAd3fpuc"', 'Date': 'Mon, 16 Mar 2026 11:28:43 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:28:43.866850" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:28:43.867030" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-004400000003/click {}</msg>
+<msg time="2026-03-16T19:28:43.867305" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:28:47.907998" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-004400000003/click HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:28:47.908113" level="DEBUG">Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '14', 'ETag': 'W/"e-9/1BuKMgFObM1mWJm+YjxtXJnUM"', 'Date': 'Mon, 16 Mar 2026 11:28:47 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:28:47.908161" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:28:47.908336" level="INFO">xpath criteria: //android.view.View[@content-desc="Log in"]</msg>
+<msg time="2026-03-16T19:28:47.908370" level="TRACE">Return: None</msg>
 <arg>${LOGIN-LOGIN-BUTTON}</arg>
 <doc>Clicks the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-02-18T16:10:01.037848" elapsed="4.195097"/>
+<status status="PASS" start="2026-03-16T19:28:41.794610" elapsed="6.113791"/>
 </kw>
-<status status="PASS" start="2026-02-18T16:09:52.266769" elapsed="12.966243"/>
+<msg time="2026-03-16T19:28:47.908458" level="TRACE">Return: None</msg>
+<status status="PASS" start="2026-03-16T19:28:33.486084" elapsed="14.422392"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="AppiumLibrary">
+<msg time="2026-03-16T19:28:47.909324" level="TRACE">Arguments: [ 'Invalid Username and Password' | '10s' ]</msg>
+<msg time="2026-03-16T19:28:47.909736" level="DEBUG">GET http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/source {}</msg>
+<msg time="2026-03-16T19:28:47.910326" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:28:50.008897" level="DEBUG">http://localhost:4723 "GET /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/source HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:28:50.009113" level="DEBUG">Remote response: status=200 | data={"value":"&lt;?xml version='1.0' encoding='UTF-8' standalone='yes' ?&gt;\r\n&lt;hierarchy index=\"0\" class=\"hierarchy\" rotation=\"0\" width=\"1080\" height=\"2400\"&gt;\r\n  &lt;android.widget.FrameLayout index=\"0\" package=\"com.hs.unleash\" class=\"android.widget.FrameLayout\" text=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"false\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[0,0][1080,2400]\" displayed=\"true\" a11y-important=\"true\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\"&gt;\r\n    &lt;android.widget.LinearLayout index=\"0\" package=\"com.hs.unleash\" class=\"android.widget.LinearLayout\" text=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"false\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[0,0][1080,2400]\" displayed=\"true\" a11y-important=\"false\" screen-reader-focusable=\"false\" drawing-order=\"1\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\"&gt;\r\n      &lt;android.widget.FrameLayout index=\"0\" package=\"com.hs.unleash\" class=\"android.widget.FrameLayout\" text=\"\" resource-id=\"android:id/content\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"false\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[0,0][1080,2400]\" displayed=\"true\" a11y-important=\"false\" screen-reader-focusable=\"false\" drawing-order=\"2\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\"&gt;\r\n        &lt;android.widget.FrameLayout index=\"0\" package=\"com.hs.unleash\" class=\"android.widget.FrameLayout\" text=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"true\" focused=\"true\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[0,0][1080,2400]\" displayed=\"true\" a11y-important=\"false\" screen-reader-focusable=\"false\" drawing-order=\"1\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" pane-title=\" \" window-id=\"43\"&gt;\r\n          &lt;android.view.View index=\"0\" package=\"com.hs.unleash\" class=\"android.view.View\" text=\"\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"false\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[0,0][1080,2400]\" displayed=\"true\" a11y-important=\"false\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\"&gt;\r\n            &lt;android.view.View index=\"0\" package=\"com.hs.unleash\" class=\"android.view.View\" text=\"\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"false\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[0,0][1080,2400]\" displayed=\"true\" a11y-important=\"false\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\"&gt;\r\n              &lt;android.view.View index=\"0\" package=\"com.hs.unleash\" class=\"android.view.View\" text=\"\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"false\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[0,0][1080,2337]\" displayed=\"true\" a11y-important=\"false\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\"&gt;\r\n                &lt;android.view.View index=\"0\" package=\"com.hs.unleash\" class=\"android.view.View\" text=\"\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"false\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[0,0][1080,2337]\" displayed=\"true\" a11y-important=\"false\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\"&gt;\r\n                  &lt;android.view.View index=\"0\" package=\"com.hs.unleash\" class=\"android.view.View\" text=\"\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"false\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[0,63][1080,2121]\" displayed=\"true\" a11y-important=\"false\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\"&gt;\r\n                    &lt;android.view.View index=\"0\" package=\"com.hs.unleash\" class=\"android.view.View\" text=\"\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"true\" enabled=\"true\" focusable=\"true\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[26,136][152,262]\" displayed=\"true\" a11y-important=\"true\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n                    &lt;android.widget.ImageView index=\"1\" package=\"com.hs.unleash\" class=\"android.widget.ImageView\" text=\"\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"false\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[40,136][1040,585]\" displayed=\"true\" a11y-important=\"false\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n                    &lt;android.view.View index=\"2\" package=\"com.hs.unleash\" class=\"android.view.View\" text=\"\" content-desc=\"Sign in\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"true\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[436,585][644,664]\" displayed=\"true\" a11y-important=\"true\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n                    &lt;android.view.View index=\"3\" package=\"com.hs.unleash\" class=\"android.view.View\" text=\"\" content-desc=\"Sign in with your email address\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"true\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[261,713][819,760]\" displayed=\"true\" a11y-important=\"true\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n                    &lt;android.widget.ImageView index=\"4\" package=\"com.hs.unleash\" class=\"android.widget.ImageView\" text=\"\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"false\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[82,858][148,923]\" displayed=\"true\" a11y-important=\"false\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n                    &lt;android.widget.EditText index=\"5\" package=\"com.hs.unleash\" class=\"android.widget.EditText\" text=\"invalid@email.com\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"true\" enabled=\"true\" focusable=\"true\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[195,812][1037,969]\" displayed=\"true\" hint=\"Email\" a11y-important=\"true\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n                    &lt;android.widget.ImageView index=\"6\" package=\"com.hs.unleash\" class=\"android.widget.ImageView\" text=\"\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"false\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[82,1096][148,1161]\" displayed=\"true\" a11y-important=\"false\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n                    &lt;android.widget.EditText index=\"7\" package=\"com.hs.unleash\" class=\"android.widget.EditText\" text=\"•••••••••••••\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"true\" enabled=\"true\" focusable=\"true\" focused=\"false\" long-clickable=\"false\" password=\"true\" scrollable=\"false\" selected=\"false\" bounds=\"[195,1050][1037,1207]\" displayed=\"true\" hint=\"Password\" a11y-important=\"true\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\"&gt;\r\n                      &lt;android.widget.ImageView index=\"0\" package=\"com.hs.unleash\" class=\"android.widget.ImageView\" text=\"\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"true\" enabled=\"true\" focusable=\"true\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[911,1065][1037,1191]\" displayed=\"true\" a11y-important=\"true\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n                    &lt;/android.widget.EditText&gt;\r\n                    &lt;android.view.View index=\"8\" package=\"com.hs.unleash\" class=\"android.view.View\" text=\"\" content-desc=\"Remember Me\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"true\" enabled=\"true\" focusable=\"true\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[40,1285][438,1358]\" displayed=\"true\" a11y-important=\"true\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n                    &lt;android.view.View index=\"9\" package=\"com.hs.unleash\" class=\"android.view.View\" text=\"\" content-desc=\"Forgot Password?\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"true\" enabled=\"true\" focusable=\"true\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[779,1303][1040,1340]\" displayed=\"true\" a11y-important=\"true\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n                    &lt;android.view.View index=\"10\" package=\"com.hs.unleash\" class=\"android.view.View\" text=\"\" content-desc=\"Log in\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"true\" enabled=\"true\" focusable=\"true\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[40,1481][1040,1647]\" displayed=\"true\" a11y-important=\"true\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n                    &lt;android.view.View index=\"11\" package=\"com.hs.unleash\" class=\"android.view.View\" text=\"\" content-desc=\"Don't have an account?&amp;#10;Sign up\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"true\" enabled=\"true\" focusable=\"true\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[40,1671][1040,1713]\" displayed=\"true\" a11y-important=\"true\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n                    &lt;android.view.View index=\"12\" package=\"com.hs.unleash\" class=\"android.view.View\" text=\"\" content-desc=\"Or Sign in using\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"true\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[444,1762][636,1794]\" displayed=\"true\" a11y-important=\"true\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n                    &lt;android.widget.ImageView index=\"13\" package=\"com.hs.unleash\" class=\"android.widget.ImageView\" text=\"\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"true\" enabled=\"true\" focusable=\"true\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[353,1843][521,2011]\" displayed=\"true\" a11y-important=\"true\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n                    &lt;android.widget.ImageView index=\"14\" package=\"com.hs.unleash\" class=\"android.widget.ImageView\" text=\"\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"true\" enabled=\"true\" focusable=\"true\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[559,1843][727,2011]\" displayed=\"true\" a11y-important=\"true\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n                  &lt;/android.view.View&gt;\r\n                &lt;/android.view.View&gt;\r\n              &lt;/android.view.View&gt;\r\n              &lt;android.view.View index=\"1\" package=\"com.hs.unleash\" class=\"android.view.View\" text=\"\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"false\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"false\" selected=\"false\" bounds=\"[0,0][1080,2337]\" displayed=\"true\" a11y-important=\"false\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\"&gt;\r\n                &lt;android.view.View index=\"0\" package=\"com.hs.unleash\" class=\"android.view.View\" text=\"\" content-desc=\"Error&amp;#10;Invalid Username and Password\" resource-id=\"\" checkable=\"false\" checked=\"false\" clickable=\"false\" enabled=\"true\" focusable=\"true\" focused=\"false\" long-clickable=\"false\" password=\"false\" scrollable=\"true\" selected=\"false\" bounds=\"[0,0][1080,281]\" displayed=\"true\" a11y-important=\"true\" screen-reader-focusable=\"false\" drawing-order=\"0\" showing-hint=\"false\" text-entry-key=\"false\" dismissable=\"false\" a11y-focused=\"false\" heading=\"false\" live-region=\"0\" context-clickable=\"false\" content-invalid=\"false\" window-id=\"43\" /&gt;\r\n              &lt;/android.view.View&gt;\r\n            &lt;/android.view.View&gt;\r\n          &lt;/android.view.View&gt;\r\n        &lt;/android.widget.FrameLayout&gt;\r\n      &lt;/android.widget.FrameLayout&gt;\r\n    &lt;/android.widget.LinearLayout&gt;\r\n  &lt;/android.widget.FrameLayout&gt;\r\n&lt;/hierarchy&gt;"} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '18935', 'ETag': 'W/"49f7-ls2QXe39dTn41/acMdLyk5P5FuQ"', 'Date': 'Mon, 16 Mar 2026 11:28:50 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:28:50.009622" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:28:50.010041" level="TRACE">Return: None</msg>
+<arg>Invalid Username and Password</arg>
+<arg>${TIME_OUT}</arg>
+<doc>Waits until the ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-03-16T19:28:47.909089" elapsed="2.101036"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<msg time="2026-03-16T19:28:50.011010" level="TRACE">Arguments: [ 'Invalid login attempt correctly handled' ]</msg>
+<msg time="2026-03-16T19:28:50.011329" level="TRACE">Return: None</msg>
+<arg>Invalid login attempt correctly handled</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-16T19:28:50.010653" elapsed="0.000868"/>
+</kw>
+<doc>Verify error message is shown for invalid credentials</doc>
+<tag>Sanity_Testing</tag>
+<status status="PASS" start="2026-03-16T19:28:14.759106" elapsed="35.252999"/>
+</test>
+<test id="s1-t4" name="Verify that the user can successfully Login using valid email and password" line="27">
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-03-16T19:28:50.014729" level="TRACE">Arguments: [ '//android.widget.EditText[1]' ]</msg>
+<msg time="2026-03-16T19:28:50.018718" level="INFO">Clicking element '//android.widget.EditText[1]'.</msg>
+<msg time="2026-03-16T19:28:50.019401" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements {'using': 'xpath', 'value': '//android.widget.EditText[1]'}</msg>
+<msg time="2026-03-16T19:28:50.021130" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:28:52.108457" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:28:52.108552" level="DEBUG">Remote response: status=200 | data={"value":[{"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-002b-0000-003e00000003","ELEMENT":"00000000-0000-002b-0000-003e00000003"}]} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '139', 'ETag': 'W/"8b-RPnmvq5TJfNWuino/JJw1taQX2Q"', 'Date': 'Mon, 16 Mar 2026 11:28:52 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:28:52.108595" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:28:52.108794" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-003e00000003/click {}</msg>
+<msg time="2026-03-16T19:28:52.109032" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:28:54.209169" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-003e00000003/click HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:28:54.209317" level="DEBUG">Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '14', 'ETag': 'W/"e-9/1BuKMgFObM1mWJm+YjxtXJnUM"', 'Date': 'Mon, 16 Mar 2026 11:28:54 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:28:54.209387" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:28:54.209575" level="INFO">xpath criteria: //android.widget.EditText[1]</msg>
+<msg time="2026-03-16T19:28:54.209602" level="TRACE">Return: None</msg>
+<arg>${LOGIN-EMAIL-FIELD}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-16T19:28:50.014543" elapsed="4.195092"/>
+</kw>
+<kw name="Clear Text" owner="AppiumLibrary">
+<msg time="2026-03-16T19:28:54.210262" level="TRACE">Arguments: [ '//android.widget.EditText[1]' ]</msg>
+<msg time="2026-03-16T19:28:54.211570" level="INFO">Clear text field '//android.widget.EditText[1]'</msg>
+<msg time="2026-03-16T19:28:54.211698" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements {'using': 'xpath', 'value': '//android.widget.EditText[1]'}</msg>
+<msg time="2026-03-16T19:28:54.211956" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:28:56.293775" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:28:56.293875" level="DEBUG">Remote response: status=200 | data={"value":[{"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-002b-0000-003e00000003","ELEMENT":"00000000-0000-002b-0000-003e00000003"}]} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '139', 'ETag': 'W/"8b-RPnmvq5TJfNWuino/JJw1taQX2Q"', 'Date': 'Mon, 16 Mar 2026 11:28:56 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:28:56.293917" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:28:56.294123" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-003e00000003/clear {}</msg>
+<msg time="2026-03-16T19:28:56.294416" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:28:58.373849" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-003e00000003/clear HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:28:58.373961" level="DEBUG">Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '14', 'ETag': 'W/"e-9/1BuKMgFObM1mWJm+YjxtXJnUM"', 'Date': 'Mon, 16 Mar 2026 11:28:58 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:28:58.374011" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:28:58.374154" level="INFO">xpath criteria: //android.widget.EditText[1]</msg>
+<msg time="2026-03-16T19:28:58.374186" level="TRACE">Return: None</msg>
+<arg>${LOGIN-EMAIL-FIELD}</arg>
+<doc>Clears the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-16T19:28:54.210014" elapsed="4.164256"/>
+</kw>
+<kw name="Input User Email Address" owner="Keywords">
+<msg time="2026-03-16T19:28:58.375191" level="TRACE">Arguments: [  ]</msg>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-03-16T19:28:58.375481" level="TRACE">Arguments: [ '//android.widget.EditText[1]' ]</msg>
+<msg time="2026-03-16T19:28:58.376727" level="INFO">Clicking element '//android.widget.EditText[1]'.</msg>
+<msg time="2026-03-16T19:28:58.376846" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements {'using': 'xpath', 'value': '//android.widget.EditText[1]'}</msg>
+<msg time="2026-03-16T19:28:58.377087" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:29:00.462770" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:29:00.462867" level="DEBUG">Remote response: status=200 | data={"value":[{"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-002b-0000-003e00000003","ELEMENT":"00000000-0000-002b-0000-003e00000003"}]} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '139', 'ETag': 'W/"8b-RPnmvq5TJfNWuino/JJw1taQX2Q"', 'Date': 'Mon, 16 Mar 2026 11:29:00 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:29:00.462911" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:29:00.463086" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-003e00000003/click {}</msg>
+<msg time="2026-03-16T19:29:00.463353" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:29:02.614150" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-003e00000003/click HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:29:02.614438" level="DEBUG">Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '14', 'ETag': 'W/"e-9/1BuKMgFObM1mWJm+YjxtXJnUM"', 'Date': 'Mon, 16 Mar 2026 11:29:02 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:29:02.614757" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:29:02.615298" level="INFO">xpath criteria: //android.widget.EditText[1]</msg>
+<msg time="2026-03-16T19:29:02.615414" level="TRACE">Return: None</msg>
+<arg>${LOGIN-EMAIL-FIELD}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-16T19:28:58.375288" elapsed="4.240222"/>
+</kw>
+<kw name="Input Text" owner="AppiumLibrary">
+<msg time="2026-03-16T19:29:02.616608" level="TRACE">Arguments: [ '//android.widget.EditText[1]' | 'caath0026@gmail.com' ]</msg>
+<msg time="2026-03-16T19:29:02.628515" level="INFO">Typing text 'caath0026@gmail.com' into text field '//android.widget.EditText[1]'</msg>
+<msg time="2026-03-16T19:29:02.629522" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements {'using': 'xpath', 'value': '//android.widget.EditText[1]'}</msg>
+<msg time="2026-03-16T19:29:02.630527" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:29:04.707374" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:29:04.707531" level="DEBUG">Remote response: status=200 | data={"value":[{"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-002b-0000-003e00000003","ELEMENT":"00000000-0000-002b-0000-003e00000003"}]} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '139', 'ETag': 'W/"8b-RPnmvq5TJfNWuino/JJw1taQX2Q"', 'Date': 'Mon, 16 Mar 2026 11:29:04 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:29:04.707615" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:29:04.707897" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-003e00000003/value {'text': 'caath0026@gmail.com', 'value': ['c', 'a', 'a', 't', 'h', '0', '0', '2', '6', '@', 'g', 'm', 'a', 'i', 'l', '.', 'c', 'o', 'm']}</msg>
+<msg time="2026-03-16T19:29:04.708285" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:29:06.790021" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-003e00000003/value HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:29:06.790215" level="DEBUG">Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '14', 'ETag': 'W/"e-9/1BuKMgFObM1mWJm+YjxtXJnUM"', 'Date': 'Mon, 16 Mar 2026 11:29:06 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:29:06.790269" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:29:06.790460" level="INFO">xpath criteria: //android.widget.EditText[1]</msg>
+<msg time="2026-03-16T19:29:06.790593" level="TRACE">Return: None</msg>
+<arg>${LOGIN-EMAIL-FIELD}</arg>
+<arg>${USER-CREDS}[userEmail]</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-16T19:29:02.615991" elapsed="4.174649"/>
+</kw>
+<msg time="2026-03-16T19:29:06.790879" level="TRACE">Return: None</msg>
+<status status="PASS" start="2026-03-16T19:28:58.375027" elapsed="8.415968"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-03-16T19:29:06.791478" level="TRACE">Arguments: [ '//android.widget.EditText[2]' ]</msg>
+<msg time="2026-03-16T19:29:06.793044" level="INFO">Clicking element '//android.widget.EditText[2]'.</msg>
+<msg time="2026-03-16T19:29:06.793196" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements {'using': 'xpath', 'value': '//android.widget.EditText[2]'}</msg>
+<msg time="2026-03-16T19:29:06.793483" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:29:08.894845" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:29:08.894947" level="DEBUG">Remote response: status=200 | data={"value":[{"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-002b-0000-004000000003","ELEMENT":"00000000-0000-002b-0000-004000000003"}]} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '139', 'ETag': 'W/"8b-hHbHG5gM68do7fnZoeQKDmRRAEc"', 'Date': 'Mon, 16 Mar 2026 11:29:08 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:29:08.894992" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:29:08.895199" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-004000000003/click {}</msg>
+<msg time="2026-03-16T19:29:08.895433" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:29:11.667181" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-004000000003/click HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:29:11.667403" level="DEBUG">Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '14', 'ETag': 'W/"e-9/1BuKMgFObM1mWJm+YjxtXJnUM"', 'Date': 'Mon, 16 Mar 2026 11:29:11 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:29:11.667515" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:29:11.667809" level="INFO">xpath criteria: //android.widget.EditText[2]</msg>
+<msg time="2026-03-16T19:29:11.667873" level="TRACE">Return: None</msg>
+<arg>${LOGIN-PASSWORD-FIELD}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-16T19:29:06.791338" elapsed="4.876682"/>
+</kw>
+<kw name="Clear Text" owner="AppiumLibrary">
+<msg time="2026-03-16T19:29:11.669044" level="TRACE">Arguments: [ '//android.widget.EditText[2]' ]</msg>
+<msg time="2026-03-16T19:29:11.671423" level="INFO">Clear text field '//android.widget.EditText[2]'</msg>
+<msg time="2026-03-16T19:29:11.671699" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements {'using': 'xpath', 'value': '//android.widget.EditText[2]'}</msg>
+<msg time="2026-03-16T19:29:11.672353" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:29:13.765453" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:29:13.765555" level="DEBUG">Remote response: status=200 | data={"value":[{"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-002b-0000-004000000003","ELEMENT":"00000000-0000-002b-0000-004000000003"}]} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '139', 'ETag': 'W/"8b-hHbHG5gM68do7fnZoeQKDmRRAEc"', 'Date': 'Mon, 16 Mar 2026 11:29:13 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:29:13.765629" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:29:13.765838" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-004000000003/clear {}</msg>
+<msg time="2026-03-16T19:29:13.766205" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:29:15.831027" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-004000000003/clear HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:29:15.831257" level="DEBUG">Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '14', 'ETag': 'W/"e-9/1BuKMgFObM1mWJm+YjxtXJnUM"', 'Date': 'Mon, 16 Mar 2026 11:29:15 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:29:15.831377" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:29:15.831682" level="INFO">xpath criteria: //android.widget.EditText[2]</msg>
+<msg time="2026-03-16T19:29:15.831765" level="TRACE">Return: None</msg>
+<arg>${LOGIN-PASSWORD-FIELD}</arg>
+<doc>Clears the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-16T19:29:11.668815" elapsed="4.163032"/>
+</kw>
+<kw name="Input User Password" owner="Keywords">
+<msg time="2026-03-16T19:29:15.833085" level="TRACE">Arguments: [  ]</msg>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-03-16T19:29:15.833555" level="TRACE">Arguments: [ '//android.widget.EditText[2]' ]</msg>
+<msg time="2026-03-16T19:29:15.835167" level="INFO">Clicking element '//android.widget.EditText[2]'.</msg>
+<msg time="2026-03-16T19:29:15.835326" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements {'using': 'xpath', 'value': '//android.widget.EditText[2]'}</msg>
+<msg time="2026-03-16T19:29:15.835918" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:29:17.902291" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:29:17.902692" level="DEBUG">Remote response: status=200 | data={"value":[{"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-002b-0000-004000000003","ELEMENT":"00000000-0000-002b-0000-004000000003"}]} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '139', 'ETag': 'W/"8b-hHbHG5gM68do7fnZoeQKDmRRAEc"', 'Date': 'Mon, 16 Mar 2026 11:29:17 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:29:17.902828" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:29:17.903126" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-004000000003/click {}</msg>
+<msg time="2026-03-16T19:29:17.903448" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:29:20.036795" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-004000000003/click HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:29:20.036985" level="DEBUG">Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '14', 'ETag': 'W/"e-9/1BuKMgFObM1mWJm+YjxtXJnUM"', 'Date': 'Mon, 16 Mar 2026 11:29:20 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:29:20.037081" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:29:20.037240" level="INFO">xpath criteria: //android.widget.EditText[2]</msg>
+<msg time="2026-03-16T19:29:20.037269" level="TRACE">Return: None</msg>
+<arg>${LOGIN-PASSWORD-FIELD}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-16T19:29:15.833372" elapsed="4.203929"/>
+</kw>
+<kw name="Input Text" owner="AppiumLibrary">
+<msg time="2026-03-16T19:29:20.037599" level="TRACE">Arguments: [ '//android.widget.EditText[2]' | 'Unleash@1234' ]</msg>
+<msg time="2026-03-16T19:29:20.038492" level="INFO">Typing text 'Unleash@1234' into text field '//android.widget.EditText[2]'</msg>
+<msg time="2026-03-16T19:29:20.038614" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements {'using': 'xpath', 'value': '//android.widget.EditText[2]'}</msg>
+<msg time="2026-03-16T19:29:20.038897" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:29:22.118918" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:29:22.119094" level="DEBUG">Remote response: status=200 | data={"value":[{"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-002b-0000-004000000003","ELEMENT":"00000000-0000-002b-0000-004000000003"}]} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '139', 'ETag': 'W/"8b-hHbHG5gM68do7fnZoeQKDmRRAEc"', 'Date': 'Mon, 16 Mar 2026 11:29:22 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:29:22.119180" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:29:22.119916" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-004000000003/value {'text': 'Unleash@1234', 'value': ['U', 'n', 'l', 'e', 'a', 's', 'h', '@', '1', '2', '3', '4']}</msg>
+<msg time="2026-03-16T19:29:22.120347" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:29:24.197273" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-004000000003/value HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:29:24.197374" level="DEBUG">Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '14', 'ETag': 'W/"e-9/1BuKMgFObM1mWJm+YjxtXJnUM"', 'Date': 'Mon, 16 Mar 2026 11:29:24 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:29:24.197416" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:29:24.197585" level="INFO">xpath criteria: //android.widget.EditText[2]</msg>
+<msg time="2026-03-16T19:29:24.197622" level="TRACE">Return: None</msg>
+<arg>${LOGIN-PASSWORD-FIELD}</arg>
+<arg>${USER-CREDS}[userPassword]</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-16T19:29:20.037463" elapsed="4.160188"/>
+</kw>
+<msg time="2026-03-16T19:29:24.197702" level="TRACE">Return: None</msg>
+<status status="PASS" start="2026-03-16T19:29:15.832757" elapsed="8.364962"/>
+</kw>
+<kw name="Tap Log in Button" owner="Keywords">
+<msg time="2026-03-16T19:29:24.198186" level="TRACE">Arguments: [  ]</msg>
+<kw name="Expect Element" owner="AppiumLibrary">
+<msg time="2026-03-16T19:29:24.198362" level="TRACE">Arguments: [ '//android.view.View[@content-desc="Log in"]' | 'enabled' ]</msg>
+<msg time="2026-03-16T19:29:24.198539" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements {'using': 'xpath', 'value': '//android.view.View[@content-desc="Log in"]'}</msg>
+<msg time="2026-03-16T19:29:24.198762" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:29:26.260234" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:29:26.260334" level="DEBUG">Remote response: status=200 | data={"value":[{"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-002b-0000-004400000003","ELEMENT":"00000000-0000-002b-0000-004400000003"}]} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '139', 'ETag': 'W/"8b-bKcvaLlqLDWjszytfZ6nAd3fpuc"', 'Date': 'Mon, 16 Mar 2026 11:29:26 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:29:26.260394" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:29:26.260601" level="DEBUG">GET http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-004400000003/enabled {}</msg>
+<msg time="2026-03-16T19:29:26.260827" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:29:28.339220" level="DEBUG">http://localhost:4723 "GET /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-004400000003/enabled HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:29:28.339416" level="DEBUG">Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '14', 'ETag': 'W/"e-2ZHvAWebNQpyjGZTg6uyV8/spTo"', 'Date': 'Mon, 16 Mar 2026 11:29:28 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:29:28.339517" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:29:28.339787" level="INFO">xpath criteria: //android.view.View[@content-desc="Log in"]</msg>
+<msg time="2026-03-16T19:29:28.339849" level="TRACE">Return: None</msg>
+<arg>${LOGIN-LOGIN-BUTTON}</arg>
+<arg>enabled</arg>
+<doc>Verifies that the element with the given ``locator`` has the desired ``state`` (visible, not visible, enabled, disabled.)</doc>
+<status status="PASS" start="2026-03-16T19:29:24.198262" elapsed="4.141653"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<msg time="2026-03-16T19:29:28.340547" level="TRACE">Arguments: [ 'Log in button is enabled' ]</msg>
+<msg time="2026-03-16T19:29:28.340895" level="TRACE">Return: None</msg>
+<arg>Log in button is enabled</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-16T19:29:28.340132" elapsed="0.000897"/>
+</kw>
+<kw name="Expect Element" owner="AppiumLibrary">
+<msg time="2026-03-16T19:29:28.341515" level="TRACE">Arguments: [ '//android.view.View[@content-desc="Remember Me"]' | 'enabled' ]</msg>
+<msg time="2026-03-16T19:29:28.341869" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements {'using': 'xpath', 'value': '//android.view.View[@content-desc="Remember Me"]'}</msg>
+<msg time="2026-03-16T19:29:28.342696" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:29:30.427600" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:29:30.427704" level="DEBUG">Remote response: status=200 | data={"value":[{"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-002b-0000-004200000003","ELEMENT":"00000000-0000-002b-0000-004200000003"}]} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '139', 'ETag': 'W/"8b-l913kFuoLHXc3cskOZx2qTXiTWI"', 'Date': 'Mon, 16 Mar 2026 11:29:30 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:29:30.427749" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:29:30.427916" level="DEBUG">GET http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-004200000003/enabled {}</msg>
+<msg time="2026-03-16T19:29:30.428130" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:29:32.497789" level="DEBUG">http://localhost:4723 "GET /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-004200000003/enabled HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:29:32.497904" level="DEBUG">Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '14', 'ETag': 'W/"e-2ZHvAWebNQpyjGZTg6uyV8/spTo"', 'Date': 'Mon, 16 Mar 2026 11:29:32 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:29:32.497954" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:29:32.498094" level="INFO">xpath criteria: //android.view.View[@content-desc="Remember Me"]</msg>
+<msg time="2026-03-16T19:29:32.498123" level="TRACE">Return: None</msg>
+<arg>${LOGIN-REMEMER ME-TOGGLE}</arg>
+<arg>enabled</arg>
+<doc>Verifies that the element with the given ``locator`` has the desired ``state`` (visible, not visible, enabled, disabled.)</doc>
+<status status="PASS" start="2026-03-16T19:29:28.341239" elapsed="4.156916"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-03-16T19:29:32.498391" level="TRACE">Arguments: [ '//android.view.View[@content-desc="Log in"]' ]</msg>
+<msg time="2026-03-16T19:29:32.499296" level="INFO">Clicking element '//android.view.View[@content-desc="Log in"]'.</msg>
+<msg time="2026-03-16T19:29:32.499400" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements {'using': 'xpath', 'value': '//android.view.View[@content-desc="Log in"]'}</msg>
+<msg time="2026-03-16T19:29:32.499766" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:29:34.576604" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:29:34.576746" level="DEBUG">Remote response: status=200 | data={"value":[{"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-002b-0000-004400000003","ELEMENT":"00000000-0000-002b-0000-004400000003"}]} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '139', 'ETag': 'W/"8b-bKcvaLlqLDWjszytfZ6nAd3fpuc"', 'Date': 'Mon, 16 Mar 2026 11:29:34 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:29:34.576793" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:29:34.576972" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-004400000003/click {}</msg>
+<msg time="2026-03-16T19:29:34.577239" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:29:36.672771" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-004400000003/click HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:29:36.672937" level="DEBUG">Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '14', 'ETag': 'W/"e-9/1BuKMgFObM1mWJm+YjxtXJnUM"', 'Date': 'Mon, 16 Mar 2026 11:29:36 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:29:36.672998" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:29:36.673133" level="INFO">xpath criteria: //android.view.View[@content-desc="Log in"]</msg>
+<msg time="2026-03-16T19:29:36.673161" level="TRACE">Return: None</msg>
+<arg>${LOGIN-LOGIN-BUTTON}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-16T19:29:32.498267" elapsed="4.175060"/>
+</kw>
+<msg time="2026-03-16T19:29:36.673394" level="TRACE">Return: None</msg>
+<status status="PASS" start="2026-03-16T19:29:24.198074" elapsed="12.475350"/>
 </kw>
 <kw name="Navigate to Profile screen" owner="Keywords">
+<msg time="2026-03-16T19:29:36.674441" level="TRACE">Arguments: [  ]</msg>
 <kw name="Wait Until Page Contains Element" owner="AppiumLibrary">
-<msg time="2026-02-18T16:10:10.151916" level="INFO">xpath criteria: //android.widget.ImageView[@content-desc="Profile"]</msg>
+<msg time="2026-03-16T19:29:36.675217" level="TRACE">Arguments: [ '//android.widget.ImageView[@content-desc="Profile"]' | '10s' ]</msg>
+<msg time="2026-03-16T19:29:36.675686" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements {'using': 'xpath', 'value': '//android.widget.ImageView[@content-desc="Profile"]'}</msg>
+<msg time="2026-03-16T19:29:36.676050" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:29:40.732044" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:29:40.732158" level="DEBUG">Remote response: status=200 | data={"value":[{"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-002b-0000-006d00000003","ELEMENT":"00000000-0000-002b-0000-006d00000003"}]} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '139', 'ETag': 'W/"8b-kPDosO/5h5qfljvm54OVZyVYikk"', 'Date': 'Mon, 16 Mar 2026 11:29:40 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:29:40.732203" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:29:40.732341" level="INFO">xpath criteria: //android.widget.ImageView[@content-desc="Profile"]</msg>
+<msg time="2026-03-16T19:29:40.732372" level="TRACE">Return: None</msg>
 <arg>${NAVBAR-PROFILE-TAB}</arg>
 <arg>${TIME_OUT}</arg>
 <doc>Waits until the element specified by the ``locator`` appears on the current page.</doc>
-<status status="PASS" start="2026-02-18T16:10:05.233356" elapsed="4.918636"/>
+<status status="PASS" start="2026-03-16T19:29:36.675013" elapsed="4.057387"/>
 </kw>
 <kw name="Click Element" owner="AppiumLibrary">
-<msg time="2026-02-18T16:10:10.153625" level="INFO">Clicking element '//android.widget.ImageView[@content-desc="Profile"]'.</msg>
-<msg time="2026-02-18T16:10:14.415397" level="INFO">xpath criteria: //android.widget.ImageView[@content-desc="Profile"]</msg>
+<msg time="2026-03-16T19:29:40.732709" level="TRACE">Arguments: [ '//android.widget.ImageView[@content-desc="Profile"]' ]</msg>
+<msg time="2026-03-16T19:29:40.733863" level="INFO">Clicking element '//android.widget.ImageView[@content-desc="Profile"]'.</msg>
+<msg time="2026-03-16T19:29:40.733978" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements {'using': 'xpath', 'value': '//android.widget.ImageView[@content-desc="Profile"]'}</msg>
+<msg time="2026-03-16T19:29:40.734228" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:29:42.875665" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:29:42.875768" level="DEBUG">Remote response: status=200 | data={"value":[{"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-002b-0000-006d00000003","ELEMENT":"00000000-0000-002b-0000-006d00000003"}]} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '139', 'ETag': 'W/"8b-kPDosO/5h5qfljvm54OVZyVYikk"', 'Date': 'Mon, 16 Mar 2026 11:29:42 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:29:42.875813" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:29:42.876023" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-006d00000003/click {}</msg>
+<msg time="2026-03-16T19:29:42.876441" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:29:45.002632" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/element/00000000-0000-002b-0000-006d00000003/click HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:29:45.002734" level="DEBUG">Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '14', 'ETag': 'W/"e-9/1BuKMgFObM1mWJm+YjxtXJnUM"', 'Date': 'Mon, 16 Mar 2026 11:29:45 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:29:45.002775" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:29:45.002894" level="INFO">xpath criteria: //android.widget.ImageView[@content-desc="Profile"]</msg>
+<msg time="2026-03-16T19:29:45.002918" level="TRACE">Return: None</msg>
 <arg>${NAVBAR-PROFILE-TAB}</arg>
 <doc>Clicks the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-02-18T16:10:10.152168" elapsed="4.263313"/>
+<status status="PASS" start="2026-03-16T19:29:40.732590" elapsed="4.270355"/>
 </kw>
 <kw name="Wait Until Page Contains Element" owner="AppiumLibrary">
-<msg time="2026-02-18T16:10:16.594004" level="INFO">xpath criteria: //android.widget.ImageView[@content-desc="Passport"]</msg>
+<msg time="2026-03-16T19:29:45.003166" level="TRACE">Arguments: [ '//android.widget.ImageView[@content-desc="Passport"]' | '10s' ]</msg>
+<msg time="2026-03-16T19:29:45.003326" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements {'using': 'xpath', 'value': '//android.widget.ImageView[@content-desc="Passport"]'}</msg>
+<msg time="2026-03-16T19:29:45.003567" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:29:47.603414" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/elements HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:29:47.603515" level="DEBUG">Remote response: status=200 | data={"value":[{"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-002b-0000-009500000003","ELEMENT":"00000000-0000-002b-0000-009500000003"}]} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '139', 'ETag': 'W/"8b-vWMUHLH+gvu1ZZNH43h1iHQxtes"', 'Date': 'Mon, 16 Mar 2026 11:29:47 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:29:47.603563" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:29:47.603707" level="INFO">xpath criteria: //android.widget.ImageView[@content-desc="Passport"]</msg>
+<msg time="2026-03-16T19:29:47.603735" level="TRACE">Return: None</msg>
 <arg>${PROFILE-PASSPORT-BUTTON}</arg>
 <arg>${TIME_OUT}</arg>
 <doc>Waits until the element specified by the ``locator`` appears on the current page.</doc>
-<status status="PASS" start="2026-02-18T16:10:14.415599" elapsed="2.178469"/>
+<status status="PASS" start="2026-03-16T19:29:45.003046" elapsed="2.600717"/>
 </kw>
-<status status="PASS" start="2026-02-18T16:10:05.233156" elapsed="11.360969"/>
+<msg time="2026-03-16T19:29:47.603888" level="TRACE">Return: None</msg>
+<status status="PASS" start="2026-03-16T19:29:36.674155" elapsed="10.929776"/>
 </kw>
 <kw name="Log To Console" owner="BuiltIn">
+<msg time="2026-03-16T19:29:47.604358" level="TRACE">Arguments: [ 'User successfully Logged in' ]</msg>
+<msg time="2026-03-16T19:29:47.604598" level="TRACE">Return: None</msg>
 <arg>User successfully Logged in</arg>
 <doc>Logs the given message to the console.</doc>
-<status status="PASS" start="2026-02-18T16:10:16.594215" elapsed="0.000228"/>
+<status status="PASS" start="2026-03-16T19:29:47.604175" elapsed="0.000463"/>
 </kw>
 <kw name="Terminate App" owner="Keywords" type="TEARDOWN">
+<msg time="2026-03-16T19:29:47.605230" level="TRACE">Arguments: [  ]</msg>
 <kw name="Terminate Application" owner="AppiumLibrary">
+<msg time="2026-03-16T19:29:47.605364" level="TRACE">Arguments: [ 'com.hs.unleash' ]</msg>
+<msg time="2026-03-16T19:29:47.605499" level="DEBUG">POST http://localhost:4723/session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/execute/sync {'script': 'mobile: terminateApp', 'args': [{'appId': 'com.hs.unleash', 'bundleId': 'com.hs.unleash'}]}</msg>
+<msg time="2026-03-16T19:29:47.605753" level="DEBUG">Starting new HTTP connection (1): localhost:4723</msg>
+<msg time="2026-03-16T19:29:50.102700" level="DEBUG">http://localhost:4723 "POST /session/8725563d-0f41-4b4a-b9e8-0a16c1246ab6/execute/sync HTTP/1.1" 200 0</msg>
+<msg time="2026-03-16T19:29:50.102944" level="DEBUG">Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'X-Powered-By': 'Express', 'Vary': 'X-HTTP-Method-Override', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '14', 'ETag': 'W/"e-2ZHvAWebNQpyjGZTg6uyV8/spTo"', 'Date': 'Mon, 16 Mar 2026 11:29:50 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=600'})</msg>
+<msg time="2026-03-16T19:29:50.103083" level="DEBUG">Finished Request</msg>
+<msg time="2026-03-16T19:29:50.103351" level="TRACE">Return: True</msg>
 <arg>${APP_PACKAGE}</arg>
 <doc>Terminates the given app on the device.</doc>
-<status status="PASS" start="2026-02-18T16:10:16.594765" elapsed="2.814702"/>
+<status status="PASS" start="2026-03-16T19:29:47.605306" elapsed="2.498129"/>
 </kw>
-<status status="PASS" start="2026-02-18T16:10:16.594613" elapsed="2.814947"/>
+<msg time="2026-03-16T19:29:50.103572" level="TRACE">Return: None</msg>
+<status status="PASS" start="2026-03-16T19:29:47.605048" elapsed="2.498602"/>
 </kw>
 <tag>Sanity_Testing</tag>
-<status status="PASS" start="2026-02-18T16:09:34.289969" elapsed="45.119625"/>
+<status status="PASS" start="2026-03-16T19:28:50.013551" elapsed="60.090644"/>
 </test>
 <doc>Validating Login functions</doc>
-<status status="PASS" start="2026-02-18T16:09:09.887159" elapsed="69.522934"/>
-</suite>
-<status status="PASS" start="2026-02-18T16:09:09.863721" elapsed="69.546912"/>
+<status status="PASS" start="2026-03-16T19:27:55.354393" elapsed="114.750974"/>
 </suite>
 <statistics>
 <total>
-<stat pass="3" fail="0" skip="0">All Tests</stat>
+<stat pass="4" fail="0" skip="0">All Tests</stat>
 </total>
 <tag>
-<stat pass="3" fail="0" skip="0">Sanity_Testing</stat>
+<stat pass="4" fail="0" skip="0">Sanity_Testing</stat>
 </tag>
 <suite>
-<stat name="Test" id="s1" pass="3" fail="0" skip="0">Test</stat>
-<stat name="Login" id="s1-s1" pass="3" fail="0" skip="0">Test.Login</stat>
+<stat name="Login" id="s1" pass="4" fail="0" skip="0">Login</stat>
 </suite>
 </statistics>
 <errors>
